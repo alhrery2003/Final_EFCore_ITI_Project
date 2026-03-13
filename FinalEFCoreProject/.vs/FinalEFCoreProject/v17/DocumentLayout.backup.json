@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\models\\order_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\models\\order_product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\models\\office.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\models\\office.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|d:\\projects\\efcore\\project\\finalefcoreproject\\finalefcoreproject\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F40D8E27-6CD6-4D98-A2FB-46C8540B7364}|FinalEFCoreProject\\FinalEFCoreProject.csproj|solutionrelative:finalefcoreproject\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwFgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T20:53:00.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\MainForm.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\MainForm.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\MainForm.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:52:24.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Models\\Payment.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Payment.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:48:21.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Order_Product.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Order_Product.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Models\\Order_Product.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Order_Product.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Models\\Order_Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:48:18.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Models\\Order.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Order.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:48:14.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Models\\Customer.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Customer.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:48:11.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Models\\Employee.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Employee.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:48:04.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Office.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Office.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Models\\Office.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Office.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Models\\Office.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:47:59.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "FinalEFCoreProject\\Models\\Product.cs",
+              "ToolTip": "D:\\Projects\\EFCore\\Project\\FinalEFCoreProject\\FinalEFCoreProject\\Models\\Product.cs",
+              "RelativeToolTip": "FinalEFCoreProject\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T18:47:54.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
